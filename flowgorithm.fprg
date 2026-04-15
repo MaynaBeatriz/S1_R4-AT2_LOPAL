@@ -4,9 +4,9 @@
         <attribute name="name" value="EX1"/>
         <attribute name="authors" value="I1HN"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-15 07:56:16 "/>
+        <attribute name="saved" value="2026-04-15 03:04:37 "/>
         <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTIwOzIwMjYtMDQtMTU7IjA3OjQwOjI0ICI7MjI5Mg=="/>
-        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTIwOzIwMjYtMDQtMTU7IjA3OjU2OjE2ICI7MTsyNDA4"/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTIwOzIwMjYtMDQtMTU7IjAzOjA0OjM3ICI7MjsyNDAx"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -16,10 +16,10 @@
             <input variable="numUm"/>
             <if expression="numUm%2==0">
                 <then>
-                    <output expression="&quot;O n&#250;mero que voc&#234; digitou &#233; inteiro&quot;" newline="True"/>
+                    <output expression="&quot;O n&#250;mero que voc&#234; digitou &#233; par&quot;" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;O n&#250;mero que voc&#234; digitou n&#227;o &#233; inteiro&quot;" newline="True"/>
+                    <output expression="&quot;O n&#250;mero que voc&#234; digitou n&#227;o &#233; &#237;mpar&quot;" newline="True"/>
                 </else>
             </if>
         </body>
