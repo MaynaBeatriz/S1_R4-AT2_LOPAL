@@ -12,4 +12,3 @@ if (isNaN(valor)) {
     cashback = valor * 0.02;
     alert(`O valor da sua compra será ${valor} e terá ${cashback} de cashback`);
 }
-
